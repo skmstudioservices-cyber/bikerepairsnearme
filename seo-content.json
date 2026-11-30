@@ -1,0 +1,69 @@
+{
+  "origin": "https://bikerepairsnearme.pages.dev",
+  "siteName": "Bike Repair Shops Near Me",
+  "slug": "motorcycle-repair-and-service-checklist",
+  "categoryLabel": "bike repair shop",
+  "kicker": "Two-wheeler maintenance",
+  "title": "Choosing a Bike Repair Shop: Service Estimate, Parts and Safety Checks",
+  "description": "Prepare for a motorcycle or scooter repair with a checklist for diagnosis, parts, labour, safety checks and service records.",
+  "intro": "A nearby bike repair shop is a starting point. Before approving work, explain the symptoms, ask for a diagnosis and confirm the parts, labour, timeline and warranty. Keep maintenance records so future service decisions are based on the vehicle's history.",
+  "guideCardTitle": "Bike repair guide: service, parts and safety checks",
+  "guideCardDescription": "Prepare for a two-wheeler workshop visit and compare estimates before authorising repairs.",
+  "sections": [
+    {
+      "heading": "Describe the fault and confirm the service scope",
+      "body": "Note the symptoms, warning lights, unusual sounds, leaks and when the problem occurs. Regular service, brake work, tyre replacement, electrical faults and engine diagnosis require different checks. Ask the mechanic to explain the findings and the proposed work before replacing components.",
+      "points": [
+        "Share the model, year and recent service history.",
+        "Describe when the problem appears and any warning lights.",
+        "Ask for a diagnostic check before replacing parts.",
+        "Request a written estimate before work begins."
+      ]
+    },
+    {
+      "heading": "Compare parts, labour and warranty",
+      "body": "Ask whether the parts are genuine, original-equipment equivalent, aftermarket or refurbished. Confirm the part identity, labour charge, consumables and any effect on an existing warranty. Ask whether replaced parts can be returned and what warranty applies to the repair.",
+      "points": [
+        "Check part brand and compatibility with the model.",
+        "Confirm labour and consumables in the estimate.",
+        "Ask for repair warranty details in writing.",
+        "Keep the invoice and service record."
+      ]
+    },
+    {
+      "heading": "Inspect the two-wheeler at collection",
+      "body": "Before leaving, check the repaired function, lights, horn, brakes and visible condition. Ask the mechanic to explain any follow-up work and service interval. If the vehicle still shows a safety warning or a repair-related symptom, report it before leaving the workshop.",
+      "points": [
+        "Test the specific repaired component safely.",
+        "Check lights, horn and basic controls.",
+        "Confirm the work performed matches the invoice.",
+        "Keep the next service recommendation."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What should I tell a mechanic before a bike repair?",
+      "a": "Share the model, recent service history, symptoms, warning lights and when the issue occurs. This helps the shop diagnose before replacing parts."
+    },
+    {
+      "q": "How do I compare bike repair estimates?",
+      "a": "Compare the diagnostic work, part identity, labour, consumables, time and warranty. Ask for the estimate in writing."
+    },
+    {
+      "q": "Can I ask for old parts after a repair?",
+      "a": "Ask the workshop before the job starts. Some parts may be subject to supplier exchange or safe disposal, but the arrangement should be explained."
+    },
+    {
+      "q": "What should I check before riding away after a repair?",
+      "a": "Check the repaired feature, lights, horn, brakes and visible condition. Do not ride if a safety warning or serious fault remains."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Ministry of Road Transport and Highways",
+      "url": "https://morth.nic.in/",
+      "note": "Official road transport and vehicle safety information."
+    }
+  ]
+}
