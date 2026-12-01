@@ -65,5 +65,66 @@
       "url": "https://morth.nic.in/",
       "note": "Official road transport and vehicle safety information."
     }
+  ],
+  "dateModified": "2026-12-01",
+  "relatedGuides": [
+    {
+      "slug": "motorcycle-repair-service-scope-and-safety-checklist",
+      "kicker": "Practical planning guide",
+      "categoryLabel": "bike repair shop",
+      "title": "Motorcycle Repair Checklist: Service Scope, Safety Parts and Road Test",
+      "description": "Prepare for a motorcycle repair with checks for diagnosis, safety-critical parts, written estimates, parts approval and post-repair inspection.",
+      "intro": "A nearby motorcycle workshop listing helps you find a repair option, but it does not verify technical skill or parts quality. Explain the symptom, ask how the fault will be checked and approve the repair scope and estimate before work begins.",
+      "sections": [
+        {
+          "heading": "Describe the issue and ask for a clear diagnosis",
+          "body": "Note when the problem occurs, warning lights, unusual sounds, handling changes and recent service history. Ask the mechanic to identify the suspected cause and explain any tests. If brakes, tyres, steering or structural components may be faulty, do not ride the motorcycle until it has been checked by a qualified mechanic.",
+          "points": [
+            "Record symptoms and recent repairs before the visit.",
+            "Ask which checks support the proposed diagnosis.",
+            "Do not ride when a safety-critical fault is suspected."
+          ]
+        },
+        {
+          "heading": "Review parts and the repair estimate",
+          "body": "Request a breakdown of parts, labour and other charges. Ask whether replacement items are original, manufacturer-approved or aftermarket, and clarify warranty coverage. For additional work discovered during repair, request an updated estimate and approve it before the workshop proceeds.",
+          "points": [
+            "Get the scope and price in writing.",
+            "Clarify part type, brand and warranty before approval.",
+            "Approve additional work only after reviewing the revised estimate."
+          ]
+        },
+        {
+          "heading": "Check the motorcycle before returning to the road",
+          "body": "Review the invoice and ask what was adjusted, replaced and tested. Confirm that critical fasteners, brakes, tyres, lights and controls have been checked as relevant to the repair. Follow the mechanic's advice about a safe test ride and keep the service record for future maintenance.",
+          "points": [
+            "Match the final invoice to the approved work.",
+            "Ask what safety checks were completed.",
+            "Keep the invoice and warranty information."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Should I ride a motorcycle with a brake or steering problem to the workshop?",
+          "a": "Do not assume it is safe. Seek qualified advice or recovery assistance rather than riding with a suspected safety-critical fault."
+        },
+        {
+          "q": "Can I ask for replaced parts back?",
+          "a": "Ask the workshop before work begins; return or disposal practices may vary and some parts may be subject to a core-return process."
+        },
+        {
+          "q": "What should I check after a motorcycle repair?",
+          "a": "Review the invoice, ask about safety checks and follow the mechanic's advice before returning to normal use."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Ministry of Road Transport and Highways",
+          "url": "https://morth.nic.in/",
+          "note": "Official road transport and vehicle safety information."
+        }
+      ]
+    }
   ]
 }
